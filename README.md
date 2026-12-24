@@ -1,18 +1,18 @@
-# Ocean Voice 3.0 (Ocean glass theme)
+# Patidar Voice 3.0 (Glass theme)
 
-Voice se phone control karne wala Android app. Animated ocean-glass UI, Gemini AI, aur poori settings page.
+Voice se phone control karne wala Android app. Animated glass UI, Gemini AI, aur poori settings page.
 
 ## Build (GitHub se APK)
 1. Is folder ke **andar ki files** (app/, .github/, build.gradle.kts, settings.gradle.kts ...) ko GitHub repo ke **root** mein upload karo.
 2. Repo > Actions > "Build APK" > Run workflow (ya bas push karo).
-3. Run khatam hone par neeche **Artifacts > ocean-voice-apk** se APK download karo.
+3. Run khatam hone par neeche **Artifacts > patidar-voice-apk** se APK download karo.
 
 ## Build (Android Studio)
 Folder open karo (JDK 17), Gradle sync hone do, phir Run / Build APK.
 
 ## Pehli baar setup (Settings tab mein)
 1. Microphone permission allow karo.
-2. Accessibility > Ocean Voice > ON (back, scroll, click, type, screenshot, lock ke liye).
+2. Accessibility > Patidar Voice > ON (back, scroll, click, type, screenshot, lock ke liye).
 3. "Display over other apps" allow karo (background se app kholne ke liye).
 4. Contacts + Call allow karo (naam bolkar call ke liye).
 5. "Modify system settings" allow karo (brightness ke liye).
